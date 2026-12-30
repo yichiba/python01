@@ -19,7 +19,7 @@ def ft_load(path: str) -> list:
         print(f"Error : {error}")
         return None
 
-    print(f"The shape of image is: {img_arr.shape}")
+    # print(f"The shape of image is: {img_arr.shape}")
     return img_arr
 
 

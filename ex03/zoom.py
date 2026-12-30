@@ -49,7 +49,10 @@ def ft_zoom(image: np.ndarray, y0: int, y1: int, x0: int, x1: int):
 
 def main():
     """Load the image and display a zoomed, greyscale crop."""
+
     img = ft_load("animal.jpeg")
+    if img is None:
+        return None
     ft_zoom(img, 150, 550, 350, 750)
 
 
